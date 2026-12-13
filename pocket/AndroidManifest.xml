@@ -82,15 +82,22 @@
             android:label="@string/pocketmode_short_title"
             android:theme="@style/Theme.SubSettingsBase">
             <intent-filter>
-                <action android:name="com.android.settings.action.IA_SETTINGS" />
+                <action android:name="org.lineageos.settings.action.XIAOMI_PARTS_SETTINGS" />
+                <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
 
             <meta-data
-                android:name="com.android.settings.category"
-                android:value="com.android.settings.category.ia.display" />
+                android:name="org.lineageos.settings.category"
+                android:value="display_category" />
             <meta-data
-                android:name="com.android.settings.summary"
+                android:name="org.lineageos.settings.summary"
                 android:resource="@string/pocketmode_summary" />
+            <meta-data
+                android:name="org.lineageos.settings.icon"
+                android:resource="@drawable/ic_pocket_mode" />
+            <meta-data
+                android:name="org.lineageos.settings.icon_tintable"
+                android:value="true" />
         </activity>
 
     </application>
